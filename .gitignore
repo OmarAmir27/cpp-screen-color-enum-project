@@ -1,0 +1,63 @@
+# ------------------------------------------------------------------
+# Generic ignores for C/C++ projects
+# ------------------------------------------------------------------
+
+# Build directories
+build/
+cmake-build-debug/
+cmake-build-release/
+
+# Executables and apps
+*.exe
+*.out
+*.app
+
+# Object and intermediate files
+*.o
+*.obj
+*.lo
+*.la
+*.al
+
+# Libraries
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Dependency directories
+.deps/
+
+# ------------------------------------------------------------------
+# Editor and OS artifacts
+# ------------------------------------------------------------------
+
+# Visual Studio Code workspace
+.vscode/
+
+# Visual Studio project / solution files
+*.vcxproj*
+*.sln
+*.suo
+*.user
+
+# Logs
+*.log
+
+# Temporary/backup files
+*~
+*.tmp
+*.bak
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# End of .gitignore
